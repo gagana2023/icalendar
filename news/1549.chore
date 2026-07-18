@@ -1,0 +1,1 @@
+Added a regression test using the calendar example from :pr:`1356#issuecomment-4938460560`, parsing a real-world PNG ``ATTACH`` and confirming :attr:`~icalendar.prop.binary.vBinary.bytes` decodes it losslessly. I used AI to assist me with this change. @gagana2023
